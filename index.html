@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hunza Yadgar Biryani</title>
+<meta name="description" content="Hunza Yadgar Biryani. Grab a handful of rice and throw it at the pot.">
+<meta name="theme-color" content="#B14A36">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Marhey:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <!-- Logo goes here, before the nav button, linking to index.html -->
+  <button class="cut quiet" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Pages"><i></i><i></i><i></i></button>
+  <nav id="nav" aria-label="Main">
+    <a class="cut quiet" href="index.html" aria-current="page">Home</a>
+    <a class="cut quiet" href="about.html">About</a>
+    <a class="cut quiet" href="menu.html">Menu</a>
+    <a class="cut quiet" href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="hero">
+    <!-- The visible logo is painted on the pot in main.js from logo.js. -->
+    <h1 class="sr">Hunza Yadgar Biryani</h1>
+    <canvas id="back" aria-hidden="true"></canvas>
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <div class="actions">
+      <a class="cut" href="#order">Build a plate</a>
+      <button class="cut quiet" id="pour" type="button">Pour more rice</button>
+    </div>
+  </section>
+
+  <!-- Fillings, sizes and spice levels are placeholders: replace with the real menu. -->
+  <section class="order" id="order">
+    <canvas id="ground" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <canvas id="plate" aria-hidden="true"></canvas>
+      <form id="plate-form">
+        <h2>Build your plate</h2>
+        <fieldset>
+          <legend>Filling</legend>
+          <div class="opts">
+            <label><input type="radio" name="filling" value="chicken" checked><span>Chicken</span></label>
+            <label><input type="radio" name="filling" value="beef"><span>Beef</span></label>
+            <label><input type="radio" name="filling" value="mutton"><span>Mutton</span></label>
+            <label><input type="radio" name="filling" value="vegetable"><span>Vegetable</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Size</legend>
+          <div class="opts">
+            <label><input type="radio" name="size" value="single"><span>Single</span></label>
+            <label><input type="radio" name="size" value="double" checked><span>Double</span></label>
+            <label><input type="radio" name="size" value="family"><span>Family</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Spice</legend>
+          <div class="opts">
+            <label><input type="radio" name="spice" value="mild"><span>Mild</span></label>
+            <label><input type="radio" name="spice" value="medium" checked><span>Medium</span></label>
+            <label><input type="radio" name="spice" value="hot"><span>Hot</span></label>
+          </div>
+        </fieldset>
+        <button class="cut" type="submit">Add to order</button>
+        <p id="added" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="field" id="field">
+    <canvas id="grid" aria-hidden="true"></canvas>
+    <p class="sr" lang="ur" dir="rtl">ہنزہ یادگار بریانی</p>
+  </section>
+</main>
+
+<script src="paint.js"></script>
+<script src="site.js"></script>
+<script src="logo.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

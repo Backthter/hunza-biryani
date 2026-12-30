@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu | Hunza Yadgar Biryani</title>
+<meta name="description" content="Chicken, beef, mutton and vegetable biryani.">
+<meta name="theme-color" content="#E6A341">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@400;900&family=Marhey:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page goldfinch" data-ground="goldfinch">
+<canvas id="paper" aria-hidden="true"></canvas>
+<header class="top">
+  <!-- Logo goes here, before the nav button, linking to index.html -->
+  <button class="cut quiet" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Pages"><i></i><i></i><i></i></button>
+  <nav id="nav" aria-label="Main">
+    <a class="cut quiet" href="index.html">Home</a>
+    <a class="cut quiet" href="about.html">About</a>
+    <a class="cut quiet" href="menu.html" aria-current="page">Menu</a>
+    <a class="cut quiet" href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <h1 class="cut-title"><span class="sr">Menu</span><canvas data-cut="MENU" aria-hidden="true"></canvas></h1>
+  <!-- PLACEHOLDER: replace with the real dishes and add prices. -->
+  <ul class="dishes">
+    <li>
+      <canvas class="art" data-art="chicken" aria-hidden="true"></canvas>
+      <h2>Chicken biryani</h2>
+      <p>Single, double or family</p>
+      <a class="cut" href="index.html?filling=chicken#order" aria-label="Build a chicken plate">Build this plate</a>
+    </li>
+    <li>
+      <canvas class="art" data-art="beef" aria-hidden="true"></canvas>
+      <h2>Beef biryani</h2>
+      <p>Single, double or family</p>
+      <a class="cut" href="index.html?filling=beef#order" aria-label="Build a beef plate">Build this plate</a>
+    </li>
+    <li>
+      <canvas class="art" data-art="mutton" aria-hidden="true"></canvas>
+      <h2>Mutton biryani</h2>
+      <p>Single, double or family</p>
+      <a class="cut" href="index.html?filling=mutton#order" aria-label="Build a mutton plate">Build this plate</a>
+    </li>
+    <li>
+      <canvas class="art" data-art="vegetable" aria-hidden="true"></canvas>
+      <h2>Vegetable biryani</h2>
+      <p>Single, double or family</p>
+      <a class="cut" href="index.html?filling=vegetable#order" aria-label="Build a vegetable plate">Build this plate</a>
+    </li>
+  </ul>
+</main>
+<script src="paint.js"></script>
+<script src="site.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
